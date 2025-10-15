@@ -1,0 +1,64 @@
+{
+  "expected_from_root": true,
+  "expected_base_stem": "檔名檢測名稱(目前已改為讀取資料夾名稱)",
+  "nodes": [
+    {
+      "type": "lang_group",
+      "path": "出圖/01_遊戲入口圖",
+      "naming_mode": "base_plus_lang",
+      "language_groups": {
+        "出圖/01_遊戲入口圖 (繁-越-泰)": ["zh_tw", "vi", "th"],
+        "出圖/01_遊戲入口圖 (簡-英-日)": ["zh", "en", "ja"]
+      },
+      "sizes": {
+        "200x200":  { "allowed_exts": ["png"], "size_rule_kb": { "max_kb": 100 } },
+        "212x212":  { "allowed_exts": ["png"], "size_rule_kb": { "max_kb": 100 } },
+        "800x800":  { "allowed_exts": ["png"], "size_rule_kb": { "max_kb": 500 } },
+        "245x180":  { "allowed_exts": ["jpg", "jpeg"], "size_rule_kb": { "max_kb": 200 } },
+        "328x192":  { "allowed_exts": ["jpg", "jpeg"], "size_rule_kb": { "max_kb": 200 } },
+        "480x270":  { "allowed_exts": ["jpg", "jpeg"], "size_rule_kb": { "max_kb": 200 } },
+        "480x320":  { "allowed_exts": ["jpg", "jpeg"], "size_rule_kb": { "max_kb": 200 } },
+        "540x270":  { "allowed_exts": ["jpg", "jpeg"], "size_rule_kb": { "max_kb": 300 } },
+        "770x325":  { "allowed_exts": ["jpg", "jpeg"], "size_rule_kb": { "max_kb": 300 } },
+        "1080x540": { "allowed_exts": ["jpg", "jpeg"], "size_rule_kb": { "max_kb": 500 } },
+        "1080x559": { "allowed_exts": ["jpg", "jpeg"], "size_rule_kb": { "max_kb": 500 } }
+      },
+      "dimension_rule": { "mode": "auto_from_folder" }
+    },
+
+    {
+      "type": "plain",
+      "path": "出圖/02_素材整合",
+      "naming_mode": "base_only",
+      "allowed_exts": ["jpg", "jpeg"],
+      "sizes": {
+        "4000x10090": { "allowed_exts": ["jpg", "jpeg"], "size_rule_kb": { "min_kb": null, "max_kb": null } }
+      },
+      "dimension_rule": { "mode": "explicit_from_sizes" }
+    },
+
+    {
+      "type": "plain",
+      "path": "原檔",
+      "naming_mode": "base_plus_size",
+      "allowed_exts": ["psd"],
+      "sizes": {
+        "4000x10090": {},
+        "480x320":   {},
+        "698x944":   {},
+        "800x800":   {}
+      },
+      "dimension_rule": { "mode": "from_name_suffix" }
+    }
+  ],
+
+  "exceptions": {
+    "skip_name_check_stems": [],
+    "skip_all_checks_stems": [],
+    "ignore_files_glob": ["Thumbs.db", "desktop.ini"]
+  },
+
+  "copy_behavior": {
+    "overwrite_existing": false
+  }
+}

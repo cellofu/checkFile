@@ -1,0 +1,14 @@
+services:
+  python_dev_env:
+    build: .
+
+    volumes:
+      # 1. 掛載當前專案 (pythonCheckFile)：
+      - .:/ws/checkfile
+      
+      # 2. 掛載舊專案 (urmoney-pdf-csv)：
+      - E:/work/urmoney-pdf-csv:/ws/urmoney
+      
+    # 設定容器的預設工作目錄
+    working_dir: /ws
+    tty: true # 保持容器運作，即使沒有執行任何指令

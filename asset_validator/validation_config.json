@@ -1,0 +1,42 @@
+
+{
+  "expected_stem": "7_W005_大祕寶(ONE PIECE)",
+  "required_subtrees": [
+    "出圖",
+    "出圖/01_遊戲入口圖",
+    "出圖/01_遊戲入口圖/1080x540",
+    "出圖/01_遊戲入口圖/1080x559",
+    "出圖/01_遊戲入口圖/200x200",
+    "出圖/01_遊戲入口圖/212x212",
+    "出圖/01_遊戲入口圖/245x180",
+    "出圖/01_遊戲入口圖/328x192",
+    "出圖/01_遊戲入口圖/480x270",
+    "出圖/01_遊戲入口圖/480x320",
+    "出圖/01_遊戲入口圖/540x270",
+    "出圖/01_遊戲入口圖/770x325",
+    "出圖/01_遊戲入口圖/800x800",
+    "出圖/02_素材整合",
+    "原檔"
+  ],
+  "extension_rules": {
+    "default": ["png", "jpg", "jpeg"],
+    "by_subtree": {}
+  },
+  "size_rules": {
+    "default": {"min_kb": 1, "max_kb": 5120},
+    "by_subtree": {}
+  },
+  "dimension_rules": {
+    "mode": "auto_from_folder",
+    "by_subtree": {}
+  },
+  "exceptions": {
+    "skip_name_check_stems": [],
+    "skip_all_checks_stems": [],
+    "ignore_files_glob": ["Thumbs.db", "desktop.ini"]
+  },
+  "output": {
+    "csv_report": "validation_report.csv",
+    "json_report": "validation_report.json"
+  }
+}
